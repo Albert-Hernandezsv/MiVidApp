@@ -1,0 +1,93 @@
+Claro, ¡excelente que quieras entenderlo bien! 😎
+Te explico lo que hicimos en el **Paso 6** con un enfoque comparándolo con lo que tú ya conoces de **PHP (MVC)**, para que le encuentres lógica rápido 💡
+
+---
+
+## 🧱 **¿Qué es Room en Android?**
+
+Room es como el **ORM de Android** (similar a Eloquent en Laravel o Doctrine), que nos permite trabajar con una **base de datos SQLite** usando **clases Java** en lugar de escribir SQL directo.
+
+---
+
+## ✅ Así se compara con lo que harías en PHP MVC:
+
+| PHP (MVC)             | Android con Room + MVVM            | Lo que hace                                                             |
+| --------------------- | ---------------------------------- | ----------------------------------------------------------------------- |
+| **Tabla BD SQL**      | `ActividadEntity.java`             | Representa una tabla (estructura y columnas).                           |
+| **Modelo (clase)**    | `ActividadEntity` + `ActividadDao` | La entidad + consultas posibles                                         |
+| **Controlador**       | `ActividadViewModel.java`          | Controla la lógica y da datos a la vista                                |
+| **Acceso BD (Query)** | `ActividadDao.java`                | Contiene los métodos SQL “insert, update, delete, select”               |
+| **Repositorio**       | `ActividadRepository.java`         | Puente entre el ViewModel y el DAO (llama a la BD desde un hilo aparte) |
+| **Conexión BD**       | `AppDatabase.java`                 | Equivale a la conexión (configuración de la DB SQLite)                  |
+
+---
+
+## 📄 Desglose uno por uno (en palabras sencillas):
+
+### 1️⃣ `ActividadEntity.java`
+
+* Es la **representación de la tabla**
+* Cada objeto = una fila (registro)
+* Tiene anotaciones `@Entity`, `@PrimaryKey`
+
+### 2️⃣ `ActividadDao.java`
+
+* Son las **“consultas SQL” en Java**.
+* Métodos: `insert()`, `update()`, `delete()` y `SELECT`…
+* Room genera el SQL automáticamente por ti.
+
+### 3️⃣ `AppDatabase.java`
+
+* Es nuestra **conexión a la base**, donde decimos:
+
+  * nombre de la base de datos (`mivida_database`)
+  * qué entidades tendrá (por ahora solo `ActividadEntity`)
+* Usamos el patrón Singleton (`getInstance()`), para que exista **una sola DB en toda la app**.
+
+### 4️⃣ `ActividadRepository.java`
+
+* Igual que en muchos MVC: es como el **modelo que habla directamente con la DB**.
+* Aquí llamamos al DAO pero usando **un hilo de fondo** (Android OBLIGA a no tocar la base en el hilo principal).
+* Por eso usamos: `Executors.newSingleThreadExecutor()`
+
+### 5️⃣ `ActividadViewModel.java`
+
+* Es el equivalente al **controlador**, ¡pero más inteligente!
+* Nos guarda el estado incluso si rotamos la pantalla.
+* Se comunica con el *Repository*.
+* Expone los datos como **LiveData** (observables que actualizan la UI solos cuando cambia la tabla).
+
+---
+
+## 🤝 ¿Por qué tantos archivos?
+
+Porque seguimos un patrón llamado **MVVM (Modelo – Vista – ViewModel)**
+que es el estándar Android moderno (especialmente si luego usarás Jetpack, LiveData, etc.)
+💡 *En apps reales ya no se usa todo embutido en una sola clase, como en PHP viejo, se separa por responsabilidades para que el código sea más limpio, mantenible y escalable*.
+
+---
+
+## 🎯 Resumen simple:
+
+**Entity → DAO → Database → Repository → ViewModel → Fragment (vista)**
+
+Es una **tubería de datos**:
+
+```
+Fragment (vista)
+      ↑
+ ViewModel (controlador)
+      ↑
+ Repository
+      ↑
+ DAO (CRUD)
+      ↑
+ SQLite (BD física)
+```
+
+---
+
+¿Quieres que te haga un diagrama **visual tipo dibujito** antes de seguir al Paso 7?
+¿O seguimos ya con el RecyclerView ahora que lo entendiste mejor? 😊
+
+*(Responde: “Hazme diagrama” o “Sigamos con RecyclerView”)*

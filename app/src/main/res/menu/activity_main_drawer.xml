@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_menu_home"
+            android:title="Inicio" />
+
+        <item
+            android:id="@+id/nav_actividades"
+            android:icon="@drawable/ic_menu_agenda"
+            android:title="Actividades" />
+
+        <item
+            android:id="@+id/nav_notas"
+            android:icon="@drawable/ic_menu_edit"
+            android:title="Notas" />
+
+        <item
+            android:id="@+id/nav_finanzas"
+            android:icon="@drawable/ic_menu_gallery"
+            android:title="Finanzas" />
+
+        <!-- 🔹 NUEVA OPCIÓN: PERFIL -->
+        <item
+            android:id="@+id/nav_perfil"
+            android:icon="@drawable/ic_menu_person"
+            android:title="Perfil" />
+
+        <!-- 🔹 NUEVA OPCIÓN: INFORMACIÓN -->
+        <item
+            android:id="@+id/nav_informacion"
+            android:icon="@drawable/ic_menu_info"
+            android:title="Información" />
+
+        <item
+            android:id="@+id/nav_cerrar_sesion"
+            android:icon="@drawable/ic_menu_close_clear_cancel"
+            android:title="Cerrar Sesión" />
+
+    </group>
+</menu>

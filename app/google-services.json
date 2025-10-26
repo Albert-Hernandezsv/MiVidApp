@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "821805593634",
+    "project_id": "mividapp-a5908",
+    "storage_bucket": "mividapp-a5908.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:821805593634:android:0c6fe6f81173c6e17d067b",
+        "android_client_info": {
+          "package_name": "com.example.mividapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb4bx_q-BXEouNeZEdbwuxsdB1CmzKIb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp"
+    android:orientation="vertical">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRegresar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Regresar"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp"
+        app:backgroundTint="@android:color/holo_green_dark"
+        style="@style/Widget.MaterialComponents.Button"/>
+
+
+    <TextView
+        android:text="Deudas"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvDeudas"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <com.google.android.material.button.MaterialButton
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/btnNuevaDeuda"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Agregar deuda"
+        android:textColor="@android:color/white"
+        style="@style/Widget.MaterialComponents.Button"
+        app:backgroundTint="?attr/colorPrimary"/>
+</LinearLayout>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:padding="16dp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Versión -->
+        <TextView
+            android:id="@+id/tvVersion"
+            android:textStyle="bold"
+            android:text="Versión"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/tvVersionValue"
+            android:layout_marginBottom="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Contacto -->
+        <TextView
+            android:textStyle="bold"
+            android:text="Contáctanos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btnEmail"
+            android:text="Escríbenos: servicioalcliente@mividapp.com"
+            android:layout_marginBottom="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Sucursal (Mapa) -->
+        <TextView
+            android:textStyle="bold"
+            android:text="Nuestra sucursal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- El fragment del mapa -->
+        <FrameLayout
+            android:id="@+id/map_container"
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnAbrirMaps"
+            android:text="Abrir en Google Maps"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+</ScrollView>
