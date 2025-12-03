@@ -9,6 +9,8 @@ public class MensualEntity {
     public int id;
 
     public String concepto;
+    public String nombre;
+    public boolean activo;
     public double monto;
     public String tipo; // "Ingreso" o "Gasto"
 
@@ -16,5 +18,9 @@ public class MensualEntity {
         this.concepto = concepto;
         this.monto = monto;
         this.tipo = tipo;
+    }
+
+    public MensualEntity(){
+
     }
 }

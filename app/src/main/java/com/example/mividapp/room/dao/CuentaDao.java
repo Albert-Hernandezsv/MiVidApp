@@ -13,22 +13,20 @@ import com.example.mividapp.room.viewmodel.CuentaViewModel;
 
 import java.util.List;
 
-@Dao
+@androidx.room.Dao
 public interface CuentaDao {
+    @androidx.room.Insert
+    long insertar(com.example.mividapp.room.entity.CuentaEntity c);
 
-    @Query("SELECT COUNT(*) FROM cuentas WHERE nombre = :nombreCuenta")
-    int existeCuenta(String nombreCuenta);
+    @androidx.room.Update
+    void actualizar(com.example.mividapp.room.entity.CuentaEntity c);
 
-    @Query("SELECT * FROM cuentas")
-    LiveData<List<CuentaEntity>> obtenerCuentasLive();
+    @androidx.room.Delete
+    void eliminar(com.example.mividapp.room.entity.CuentaEntity c);
 
-    @Insert
-    void insertar(CuentaEntity cuenta);
+    @androidx.room.Query("SELECT COUNT(*) FROM cuentas WHERE nombre = :nombre")
+    int existeCuenta(String nombre);
 
-    @Update
-    void actualizar(CuentaEntity cuenta);
-
-    @Delete
-    void eliminar(CuentaEntity cuenta);
+    @androidx.room.Query("SELECT * FROM cuentas ORDER BY id DESC")
+    androidx.lifecycle.LiveData<java.util.List<com.example.mividapp.room.entity.CuentaEntity>> listarCuentasLive();
 }
-

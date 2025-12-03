@@ -54,24 +54,20 @@ public class PerfilFragment extends Fragment {
     }
 
     private void runSync() {
-        SyncManager sm = new SyncManager(requireContext());
         btnSync.setEnabled(false);
         Toast.makeText(requireContext(), "Sincronizando…", Toast.LENGTH_SHORT).show();
 
-        sm.syncAll(new SyncManager.Callback() {
-            @Override public void onSuccess(int totalSubidos) {
-                btnSync.setEnabled(true);
-                Toast.makeText(requireContext(), "Listo. Subidos: " + totalSubidos, Toast.LENGTH_LONG).show();
-            }
-            @Override public void onError(String msg) {
-                btnSync.setEnabled(true);
-                Toast.makeText(requireContext(), msg, Toast.LENGTH_LONG).show();
-            }
-            @Override public void onInfo(String msg) {
-                Log.d("SYNC_INFO", msg);
-            }
-        });
+        // **Lanza el worker que vacía la tabla pending_sync**
+        com.example.mividapp.services.SyncWorker.enqueueNow(requireContext().getApplicationContext());
+
+        // Rehabilita el botón tras un pequeño delay visual (opcional)
+        btnSync.postDelayed(() -> {
+            btnSync.setEnabled(true);
+            Toast.makeText(requireContext(), "Sincronización lanzada", Toast.LENGTH_SHORT).show();
+        }, 800);
     }
+
+
 
     private void cargarDatos() {
         new Thread(() -> {

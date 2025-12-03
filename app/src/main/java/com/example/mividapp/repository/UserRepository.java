@@ -50,22 +50,25 @@ public class UserRepository {
 
     private void enqueueUserUpsert(UsuarioEntity u) {
         try {
-            JSONObject j = new JSONObject();
-            j.put("username", u.username);
-            j.put("email", u.email);
-            j.put("password_hash", u.passwordHash);
+            org.json.JSONObject data = new org.json.JSONObject();
+            data.put("username", u.username);
+            data.put("password_hash", u.passwordHash);
 
-            PendingSyncEntity e = new PendingSyncEntity();
-            e.type = "USER_UPSERT";
-            e.payloadJson = j.toString();
+            org.json.JSONObject payload = new org.json.JSONObject();
+            payload.put("email", u.email);      // ✅ arriba, como los demás
+            payload.put("data", data);          // ✅ resto dentro de "data"
+
+            com.example.mividapp.room.entity.PendingSyncEntity e = new com.example.mividapp.room.entity.PendingSyncEntity();
+            e.type = "user_upsert";             // ✅ usa minúsculas (coherente con el resto)
+            e.payloadJson = payload.toString();
             e.createdAt = System.currentTimeMillis();
             pendingDao.enqueue(e);
 
-
-            SyncWorker.enqueueNow(appContext);
-
+            // Lanza el Worker
+            com.example.mividapp.services.SyncWorker.enqueueNow(appContext);
         } catch (Exception ex) {
             ex.printStackTrace();
         }
     }
+
 }

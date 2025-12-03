@@ -10,10 +10,15 @@ public class CategoriaEntity {
     public int id;
 
     public String nombre;
-    public String colorHex; // ejemplo: "#FFA500"
+    public String colorHex;
+    public String tipo;
 
     public CategoriaEntity(String nombre, String colorHex) {
         this.nombre = nombre;
         this.colorHex = colorHex;
+    }
+
+    public CategoriaEntity(){
+
     }
 }

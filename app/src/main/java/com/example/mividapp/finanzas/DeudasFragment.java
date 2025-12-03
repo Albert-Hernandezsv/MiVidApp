@@ -145,7 +145,15 @@ public class DeudasFragment extends Fragment {
 
                     // registrar en histórico
                     MovimientoViewModel movVM = new ViewModelProvider(requireActivity()).get(MovimientoViewModel.class);
-                    movVM.insertar(new MovimientoEntity("Abono deuda "+deuda.nombre, monto, "Abono", cuentaId, deuda.id, obtenerFechaHoy()));
+                    MovimientoEntity mov = new MovimientoEntity();
+                    mov.concepto = "Abono deuda " + deuda.nombre; // si aún usas 'concepto'
+                    mov.monto = monto;
+                    mov.tipo = "EGRESO"; // o "Abono" si así lo manejas
+                    mov.cuentaId = cuentaId;
+                    mov.deudaId = deuda.id;
+                    mov.fecha =  System.currentTimeMillis(); // en vez de Strin
+                    movVM.insertar(mov);
+
                 })
                 .setNegativeButton("Cancelar", null)
                 .show();

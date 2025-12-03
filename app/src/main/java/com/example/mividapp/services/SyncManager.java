@@ -16,6 +16,12 @@ import com.example.mividapp.utils.NetworkUtil;
 import com.google.android.gms.tasks.Task;
 import com.google.android.gms.tasks.Tasks;
 
+import com.example.mividapp.room.dao.CuentaDao;
+import com.example.mividapp.room.dao.DeudaDao;
+import com.example.mividapp.room.dao.MovimientoDao;
+import com.example.mividapp.room.dao.MensualDao;
+import com.example.mividapp.room.dao.CategoriaDao;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.Executors;
@@ -30,6 +36,14 @@ public class SyncManager {
 
     private final CloudActivitiesService cloudActivities;
     private final CloudNotesService cloudNotes;
+    private final CuentaDao cuentaDao;
+    private final DeudaDao deudaDao;
+    private final MovimientoDao movimientoDao;
+    private final MensualDao mensualDao;
+    private final CategoriaDao categoriaDao;
+
+    private final CloudFinanceService cloudFinance;
+
 
     public SyncManager(Context context) {
         this.appCtx = context.getApplicationContext();
@@ -39,9 +53,20 @@ public class SyncManager {
         this.notaDao = db.notaDao();
         this.cloudActivities = new CloudActivitiesService();
         this.cloudNotes = new CloudNotesService();
+
+        AppDatabase db = AppDatabase.getInstance(appCtx);
+        this.cuentaDao = db.cuentaDao();
+        this.deudaDao = db.deudaDao();
+        this.movimientoDao = db.movimientoDao();
+        this.mensualDao = db.mensualDao();
+        this.categoriaDao = db.categoriaDao();
+
+        this.cloudFinance = new CloudFinanceService();
+
     }
 
     public interface Callback {
+
         void onSuccess(int totalSubidos);
         void onError(String msg);
         void onInfo(String msg); // opcional para logs/avance
@@ -49,6 +74,7 @@ public class SyncManager {
 
     /** Sube TODO lo local (actividades + notas) al Firestore del usuario actual. */
     public void syncAll(Callback cb) {
+
         Executors.newSingleThreadExecutor().execute(() -> {
             if (!NetworkUtil.isOnline(appCtx)) {
                 postMain(() -> cb.onError("Sin conexión. Conéctate a internet e inténtalo de nuevo."));

@@ -52,7 +52,11 @@ public class NotaAdapter extends RecyclerView.Adapter<NotaAdapter.NotaViewHolder
                     .show();
         });
 
-        holder.tvFecha.setText(nota.fecha);
+        // Convertir long -> String con formato legible
+        java.text.SimpleDateFormat sdf = new java.text.SimpleDateFormat("dd/MM/yyyy HH:mm", java.util.Locale.getDefault());
+        String fechaStr = sdf.format(new java.util.Date(nota.fecha));
+        holder.tvFecha.setText(fechaStr);
+
 
 
         CategoriaEntity cat = categorias.get(nota.categoriaId);

@@ -11,18 +11,18 @@ import com.example.mividapp.room.entity.MensualEntity;
 
 import java.util.List;
 
-@Dao
+@androidx.room.Dao
 public interface MensualDao {
-    @Query("SELECT * FROM mensuales")
-    LiveData<List<MensualEntity>> obtenerTodos();
 
-    @Insert
-    void insertar(MensualEntity m);
+    @androidx.room.Insert
+    long insertar(com.example.mividapp.room.entity.MensualEntity m);
 
-    @Delete
-    void eliminar(MensualEntity m);
+    @androidx.room.Update
+    void actualizar(com.example.mividapp.room.entity.MensualEntity m);
 
-    @Update
-    void actualizar(MensualEntity mensual);
+    @androidx.room.Delete
+    void eliminar(com.example.mividapp.room.entity.MensualEntity m);
 
+    @androidx.room.Query("SELECT * FROM mensuales ORDER BY id DESC")
+    androidx.lifecycle.LiveData<java.util.List<com.example.mividapp.room.entity.MensualEntity>> listarMensualesLive();
 }

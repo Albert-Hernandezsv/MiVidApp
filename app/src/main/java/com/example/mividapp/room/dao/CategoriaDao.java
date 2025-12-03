@@ -11,18 +11,20 @@ import com.example.mividapp.room.entity.CategoriaEntity;
 
 import java.util.List;
 
-@Dao
+
+@androidx.room.Dao
 public interface CategoriaDao {
 
-    @Insert
-    void insert(CategoriaEntity categoria);
+    @androidx.room.Insert
+    long insertar(com.example.mividapp.room.entity.CategoriaEntity c);
 
-    @Update
-    void update(CategoriaEntity categoria);
+    @androidx.room.Update
+    void actualizar(com.example.mividapp.room.entity.CategoriaEntity c);
 
-    @Delete
-    void delete(CategoriaEntity categoria);
+    @androidx.room.Delete
+    void eliminar(com.example.mividapp.room.entity.CategoriaEntity c);
 
-    @Query("SELECT * FROM categorias")
-    LiveData<List<CategoriaEntity>> getAllCategorias();
+    @androidx.room.Query("SELECT * FROM categorias ORDER BY id DESC")
+    androidx.lifecycle.LiveData<java.util.List<com.example.mividapp.room.entity.CategoriaEntity>> listarCategoriasLive();
 }
+

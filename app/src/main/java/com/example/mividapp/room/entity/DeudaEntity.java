@@ -10,10 +10,17 @@ public class DeudaEntity {
     public int id;
 
     public String nombre;
+    public String acreedor;
     public double monto;
+    public double saldoPendiente;
+    public String estado;
 
     public DeudaEntity(String nombre, double monto) {
         this.nombre = nombre;
         this.monto = monto;
+    }
+
+    public DeudaEntity(){
+
     }
 }

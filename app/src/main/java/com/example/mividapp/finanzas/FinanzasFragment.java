@@ -300,7 +300,18 @@ public class FinanzasFragment extends Fragment {
 
 
                     // Insertar movimiento
-                    movVM.insertar(new MovimientoEntity(concepto, monto, tipo, cuentaId, null, fecha));
+                    MovimientoEntity mov = new MovimientoEntity();
+                    mov.concepto = concepto;
+                    mov.monto = monto;
+                    mov.tipo = tipo;              // "Ingreso" o "Egreso"
+                    mov.cuentaId = cuentaId;
+                    mov.cuentaDestinoId = 0;      // aquí no hay destino
+                    mov.deudaId = null;
+                    mov.categoriaId = 0;          // si aplica
+                    mov.fecha = parseFechaToMillis(fecha);
+                    movVM.insertar(mov);
+
+
 
                     // SUMAR o RESTAR a la cuenta
                     CuentaEntity c = cuentaVM.getCuentas().getValue().stream()
@@ -356,7 +367,17 @@ public class FinanzasFragment extends Fragment {
                     String fecha = edtFecha.getText().toString().trim();
 
                     // Insertar movimiento como traspaso (registramos la cuenta origen)
-                    movVM.insertar(new MovimientoEntity("Traspaso", monto, "Traspaso", idOr, idDest, fecha));
+                    MovimientoEntity mov = new MovimientoEntity();
+                    mov.concepto = "Traspaso";
+                    mov.monto = monto;
+                    mov.tipo = "Traspaso";        // o "TRANSFERENCIA" si ese es tu estándar
+                    mov.cuentaId = idOr;          // origen
+                    mov.cuentaDestinoId = idDest; // destino
+                    mov.deudaId = null;
+                    mov.categoriaId = 0;          // si aplica
+                    mov.fecha = parseFechaToMillis(fecha);
+                    movVM.insertar(mov);
+
 
                     // RESTAR en origen
                     CuentaEntity origen = cuentaVM.getCuentas().getValue().stream()
@@ -374,6 +395,15 @@ public class FinanzasFragment extends Fragment {
                 })
                 .setNegativeButton("Cancelar",null)
                 .show();
+    }
+    private long parseFechaToMillis(String yyyyMMdd) {
+        try {
+            java.text.SimpleDateFormat sdf = new java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.getDefault());
+            sdf.setLenient(false);
+            return sdf.parse(yyyyMMdd).getTime();
+        } catch (Exception e) {
+            return System.currentTimeMillis();
+        }
     }
 
 

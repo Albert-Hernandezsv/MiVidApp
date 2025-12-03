@@ -28,7 +28,7 @@ import com.example.mividapp.room.entity.UsuarioEntity;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-@Database(entities = {ActividadEntity.class, CategoriaEntity.class, NotaEntity.class, CuentaEntity.class, DeudaEntity.class, MovimientoEntity.class, MensualEntity.class, UsuarioEntity.class, PendingSyncEntity.class }, version =1, exportSchema = false)
+@Database(entities = {ActividadEntity.class, CategoriaEntity.class, NotaEntity.class, CuentaEntity.class, DeudaEntity.class, MovimientoEntity.class, MensualEntity.class, UsuarioEntity.class, PendingSyncEntity.class }, version =2, exportSchema = false)
 
 public abstract class AppDatabase extends RoomDatabase {
 

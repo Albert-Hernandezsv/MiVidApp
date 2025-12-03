@@ -14,14 +14,16 @@ public class CloudService {
         db = FirebaseFirestore.getInstance();
     }
 
-    public com.google.android.gms.tasks.Task<Void> upsertUser(UsuarioEntity u) {
-        Map<String, Object> map = new HashMap<>();
+    public com.google.android.gms.tasks.Task<Void> upsertUser(com.example.mividapp.room.entity.UsuarioEntity u) {
+        java.util.Map<String, Object> map = new java.util.HashMap<>();
         map.put("username", u.username);
         map.put("email", u.email);
         map.put("password_hash", u.passwordHash);
-        // Usa SIEMPRE el path centralizado
-        return db.collection("usuarios").document(u.email).set(map);
+        return db.collection("usuarios")
+                .document(u.email)
+                .set(map, SetOptions.merge()); // merge para no pisar campos
     }
+
 
     public com.google.android.gms.tasks.Task<Void> updateUserName(String email, String newName) {
         Map<String, Object> upd = new HashMap<>();

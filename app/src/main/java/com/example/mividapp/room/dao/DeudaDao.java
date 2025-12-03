@@ -11,19 +11,12 @@ import com.example.mividapp.room.entity.DeudaEntity;
 
 import java.util.List;
 
-@Dao
+@androidx.room.Dao
 public interface DeudaDao {
+    @androidx.room.Insert long insertar(com.example.mividapp.room.entity.DeudaEntity d);
+    @androidx.room.Update void actualizar(com.example.mividapp.room.entity.DeudaEntity d);
+    @androidx.room.Delete void eliminar(com.example.mividapp.room.entity.DeudaEntity d);
 
-    @Query("SELECT * FROM deudas")
-    LiveData<List<DeudaEntity>> obtenerDeudas();
-
-
-    @Insert
-    void insertar(DeudaEntity deuda);
-
-    @Update
-    void actualizar(DeudaEntity deuda);
-
-    @Delete
-    void eliminar(DeudaEntity deuda);
+    @androidx.room.Query("SELECT * FROM deudas ORDER BY id DESC")
+    androidx.lifecycle.LiveData<java.util.List<com.example.mividapp.room.entity.DeudaEntity>> listarDeudasLive();
 }

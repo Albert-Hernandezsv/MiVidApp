@@ -28,4 +28,11 @@ public interface UsuarioDao {
 
     @Query("SELECT * FROM `user` WHERE email = :email LIMIT 1")
     UsuarioEntity findByEmail(String email);
+
+    @androidx.room.Dao
+    public interface PendingSyncDao {
+        @androidx.room.Insert
+        long enqueue(com.example.mividapp.room.entity.PendingSyncEntity e);
+    }
+
 }

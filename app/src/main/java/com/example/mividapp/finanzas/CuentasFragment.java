@@ -116,7 +116,7 @@ public class CuentasFragment extends Fragment {
                         double monto = montoStr.isEmpty() ? 0.0 : Double.parseDouble(montoStr);
 
                         if (!nombre.isEmpty()) {
-                            cuentaViewModel.insertar(new CuentaEntity(nombre, monto));
+                            cuentaViewModel.insertar(new CuentaEntity(nombre, monto, monto));
                         }
                     })
                     .setNegativeButton("Cancelar", null)

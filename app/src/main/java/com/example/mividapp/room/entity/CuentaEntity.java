@@ -11,9 +11,15 @@ public class CuentaEntity {
 
     public String nombre;
     public double monto;
+    public double saldo;
 
-    public CuentaEntity(String nombre, double monto) {
+    public CuentaEntity(String nombre, double monto, double saldo) {
         this.nombre = nombre;
         this.monto = monto;
+        this.saldo = saldo;
+    }
+
+    public  CuentaEntity(){
+
     }
 }
