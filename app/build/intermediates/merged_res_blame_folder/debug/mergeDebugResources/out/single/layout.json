@@ -1,0 +1,130 @@
+[
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_slideshow.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_slideshow.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\dialog_mensual.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\dialog_mensual.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\dialog_abono_deuda.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\dialog_abono_deuda.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_notas.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_notas.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\app_bar_main.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\app_bar_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\item_cuenta.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\item_cuenta.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_perfil.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_perfil.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_deudas.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_deudas.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_informacion.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_informacion.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\dialog_movimiento.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\dialog_movimiento.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_finanzas.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_finanzas.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "com.example.mividapp-mergeDebugResources-55:/layout/fragment_finanzas.xml",
+        "source": "com.example.mividapp-main-58:/layout/fragment_finanzas.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\item_movimiento.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\item_movimiento.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\activity_forgot.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_forgot.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\content_main.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\content_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\item_deuda.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\item_deuda.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\dialog_nueva_cuenta.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\dialog_nueva_cuenta.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\nav_header_main.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\nav_header_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_gallery.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_gallery.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_cuentas.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_cuentas.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\activity_editor_nota.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_editor_nota.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_home_resumen.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_home_resumen.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_actividades.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_actividades.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\fragment_mensuales.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_mensuales.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\item_nota.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\item_nota.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\dialog_traspaso.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\dialog_traspaso.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-mergeDebugResources-55:\\layout\\item_actividad.xml",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\item_actividad.xml"
+    }
+]

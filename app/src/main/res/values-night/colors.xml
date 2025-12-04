@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_primary">#90CAF9</color>
+    <color name="brand_secondary">#80DEEA</color>
+    <color name="brand_accent">#FFCC80</color>
+    <color name="mi_header_turquesa">#26A69A</color>
+
+    <color name="mi_fondo">#121212</color>
+    <color name="mi_superficie">#1E1E1E</color>
+    <color name="mi_fondo_tarjeta">#1E1E1E</color>
+    <color name="mi_fondo_icono_suave">#2C2C2C</color>
+
+    <color name="mi_borde">#333333</color>
+
+    <color name="mi_texto_primario">#E0E0E0</color>
+    <color name="mi_texto_secundario">#A0A0A0</color>
+    <color name="mi_input_bg">#2C2C2C</color>
+
+    <color name="finanza_verde">#66BB6A</color>
+    <color name="finanza_rojo">#EF5350</color>
+    <color name="finanza_rojo_oscuro">#E57373</color>
+    <color name="finanza_azul">#42A5F5</color>
+    <color name="finanza_azul_claro">#29B6F6</color>
+    <color name="finanza_naranja">#FFA726</color>
+    <color name="finanza_cyan">#26C6DA</color>
+    <color name="mi_rojo_alerta">#EF9A9A</color>
+
+    <color name="color_ingreso">@color/finanza_verde</color>
+    <color name="color_gasto">@color/finanza_rojo</color>
+    <color name="color_deuda">@color/finanza_rojo_oscuro</color>
+
+    <color name="traspaso_salida">#EF9A9A</color>
+    <color name="traspaso_entrada">#A5D6A7</color>
+
+    <color name="nota_fecha">#808080</color>
+    <color name="nota_icono_eliminar">#607D8B</color>
+
+    <color name="deuda_borde_suave">#4A2525</color>
+    <color name="deuda_color_principal">#EF9A9A</color>
+    <color name="deuda_fondo_boton_abonar">#1B3320</color>
+    <color name="deuda_tint_boton_abonar">#A5D6A7</color>
+</resources>

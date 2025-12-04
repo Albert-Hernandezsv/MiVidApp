@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#90CAF9</color>
+    <color name="purple_500">#1565C0</color>
+    <color name="purple_700">#0D47A1</color>
+    <color name="teal_200">#80DEEA</color>
+    <color name="teal_700">#00838F</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_primary">#1565C0</color>
+    <color name="brand_secondary">#00ACC1</color>
+    <color name="brand_accent">#FFA000</color>
+    <color name="mi_header_turquesa">#00897B</color>
+
+    <color name="mi_fondo">#F5F7FA</color>
+    <color name="mi_superficie">#FFFFFF</color>
+    <color name="mi_fondo_tarjeta">#FFFFFF</color>
+    <color name="mi_fondo_icono_suave">#F5F5F5</color>
+
+    <color name="mi_borde">#E0E0E0</color>
+
+    <color name="mi_texto_primario">#263238</color>
+    <color name="mi_texto_secundario">#546E7A</color>
+    <color name="mi_input_bg">#ECEFF1</color>
+
+    <color name="color_ingreso">#2E7D32</color>
+    <color name="color_gasto">#C62828</color>
+    <color name="color_deuda">#D84315</color>
+    <color name="mi_rojo_alerta">#E53935</color>
+
+    <color name="finanza_verde">@color/color_ingreso</color>
+    <color name="finanza_rojo">@color/color_gasto</color>
+    <color name="finanza_rojo_oscuro">#B71C1C</color>
+    <color name="finanza_azul">@color/brand_primary</color>
+    <color name="finanza_azul_claro">#42A5F5</color>
+    <color name="finanza_naranja">@color/brand_accent</color>
+    <color name="finanza_cyan">@color/brand_secondary</color>
+
+    <color name="traspaso_salida">#EF5350</color>
+    <color name="traspaso_entrada">#66BB6A</color>
+
+    <color name="nota_fecha">#9E9E9E</color>
+    <color name="nota_icono_eliminar">#B0BEC5</color>
+
+    <color name="deuda_borde_suave">#FFEBEE</color>
+    <color name="deuda_color_principal">#D32F2F</color>
+    <color name="deuda_fondo_boton_abonar">#E8F5E9</color>
+    <color name="deuda_tint_boton_abonar">#2E7D32</color>
+</resources>

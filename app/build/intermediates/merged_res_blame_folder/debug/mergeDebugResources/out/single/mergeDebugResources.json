@@ -1,0 +1,514 @@
+[
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-anydpi-v26_ic_menu_person_round.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-anydpi-v26\\ic_menu_person_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xhdpi_ic_menu_agenda.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xhdpi\\ic_menu_agenda.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xxhdpi_ic_menu_edit.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xxhdpi\\ic_menu_edit.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-hdpi_ic_menu_person.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-hdpi\\ic_menu_person.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-hdpi_ic_menu_person_round.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-hdpi\\ic_menu_person_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_logo.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_dialog_movimiento.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\dialog_movimiento.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_deuda.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_deuda.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-anydpi_ic_menu_gallery.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-anydpi\\ic_menu_gallery.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_nav_header_main.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\nav_header_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_menu_person.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_menu_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_item_cuenta.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\item_cuenta.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xxhdpi_ic_menu_manage.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xxhdpi\\ic_menu_manage.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_perfil.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_perfil.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-anydpi_ic_menu_home.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-anydpi\\ic_menu_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_mensuales.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_mensuales.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xhdpi_ic_menu_edit.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xhdpi\\ic_menu_edit.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_logo_sin.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\logo_sin.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_egreso.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_egreso.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xxhdpi_logo_sin2.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xxhdpi\\logo_sin2.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xxxhdpi_ic_menu_person.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xxxhdpi\\ic_menu_person.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xhdpi_ic_menu_close_clear_cancel.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xhdpi\\ic_menu_close_clear_cancel.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-anydpi-v26_ic_menu_person.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-anydpi-v26\\ic_menu_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_item_movimiento.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\item_movimiento.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_hamburger.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_hamburger.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_gallery.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_gallery.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_notas.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_notas.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\menu_menu_editor_nota.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\menu\\menu_editor_nota.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-mdpi_ic_menu_close_clear_cancel.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-mdpi\\ic_menu_close_clear_cancel.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xhdpi_ic_menu_person.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xhdpi\\ic_menu_person.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-hdpi_ic_menu_manage.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-hdpi\\ic_menu_manage.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xxxhdpi_logo_sin2.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xxxhdpi\\logo_sin2.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\menu_main.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\menu\\main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_app_bar_main.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\app_bar_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_bg_input_rounded.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\bg_input_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-mdpi_ic_menu_gallery.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-mdpi\\ic_menu_gallery.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-anydpi_ic_menu_agenda.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-anydpi\\ic_menu_agenda.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-mdpi_ic_menu_person_round.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-mdpi\\ic_menu_person_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-mdpi_logo_sin2.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-mdpi\\logo_sin2.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_menu_slideshow.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_menu_slideshow.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xxhdpi_ic_menu_close_clear_cancel.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xxhdpi\\ic_menu_close_clear_cancel.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_item_deuda.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\item_deuda.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xxhdpi_ic_menu_home.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xxhdpi\\ic_menu_home.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_actividades.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_actividades.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-hdpi_ic_menu_close_clear_cancel.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-hdpi\\ic_menu_close_clear_cancel.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_activity_editor_nota.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_editor_nota.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_menu_person_foreground.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_menu_person_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_dialog_nueva_cuenta.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\dialog_nueva_cuenta.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xxhdpi_ic_menu_person.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xxhdpi\\ic_menu_person.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_dialog_traspaso.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\dialog_traspaso.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_cuenta.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_cuenta.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_menu_info.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_menu_info.xml"
+    },
+    {
+        "merged": "com.example.mividapp-debug-56:/layout_fragment_finanzas.xml.flat",
+        "source": "com.example.mividapp-main-58:/layout/fragment_finanzas.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_menu_camera.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_menu_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-mdpi_ic_menu_home.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-mdpi\\ic_menu_home.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_side_nav_bar.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\side_nav_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_ingreso.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_ingreso.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_finanzas.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_finanzas.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xhdpi_logo_sin2.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xhdpi\\logo_sin2.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xxhdpi_ic_menu_gallery.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xxhdpi\\ic_menu_gallery.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_activity_forgot.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_forgot.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_menu_person_background.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_menu_person_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_slideshow.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_slideshow.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\navigation_mobile_navigation.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\navigation\\mobile_navigation.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xhdpi_ic_menu_gallery.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xhdpi\\ic_menu_gallery.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xxhdpi_ic_menu_agenda.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xxhdpi\\ic_menu_agenda.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-mdpi_ic_menu_edit.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-mdpi\\ic_menu_edit.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-mdpi_ic_menu_manage.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-mdpi\\ic_menu_manage.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-mdpi_ic_menu_person.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-mdpi\\ic_menu_person.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xhdpi_ic_menu_person_round.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xhdpi\\ic_menu_person_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\menu_activity_main_drawer.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\menu\\activity_main_drawer.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_item_nota.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\item_nota.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-hdpi_ic_menu_agenda.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-hdpi\\ic_menu_agenda.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_dialog_mensual.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\dialog_mensual.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-anydpi_ic_menu_close_clear_cancel.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-anydpi\\ic_menu_close_clear_cancel.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_baseline_add_24.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\baseline_add_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xxhdpi_ic_menu_person_round.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xxhdpi\\ic_menu_person_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_dialog_abono_deuda.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\dialog_abono_deuda.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_home_resumen.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_home_resumen.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-hdpi_logo_sin2.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-hdpi\\logo_sin2.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_baseline_add_shopping_cart_24.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\baseline_add_shopping_cart_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-anydpi_ic_menu_manage.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-anydpi\\ic_menu_manage.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-mdpi_ic_menu_agenda.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-mdpi\\ic_menu_agenda.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_informacion.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_informacion.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_content_main.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\content_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_item_actividad.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\item_actividad.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-hdpi_ic_menu_gallery.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-hdpi\\ic_menu_gallery.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-anydpi_ic_menu_edit.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-anydpi\\ic_menu_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_menu_save.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_menu_save.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-hdpi_ic_menu_edit.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-hdpi\\ic_menu_edit.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_monetization.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_monetization.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_deudas.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_deudas.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_traspaso.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_traspaso.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-hdpi_ic_menu_home.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-hdpi\\ic_menu_home.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_baseline_airline_stops_24.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\baseline_airline_stops_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_ic_mensuales.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\ic_mensuales.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xxxhdpi_ic_menu_person_round.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xxxhdpi\\ic_menu_person_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_fragment_cuentas.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\fragment_cuentas.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_bg_button_gradient.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\bg_button_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xhdpi_ic_menu_manage.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xhdpi\\ic_menu_manage.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\drawable-xhdpi_ic_menu_home.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\drawable-xhdpi\\ic_menu_home.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-debug-56:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.11.1\\com.example.mividapp-main-58:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    }
+]

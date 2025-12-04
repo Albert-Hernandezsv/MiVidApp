@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="@color/mi_superficie"
+    app:strokeColor="#E0E0E0"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <!-- Decoración Visual (Barra lateral de color) -->
+        <View
+            android:layout_width="4dp"
+            android:layout_height="40dp"
+            android:background="@color/brand_primary"
+            android:layout_marginEnd="12dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Contenido de Texto -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Título (Negro y Grande) -->
+            <TextView
+                android:id="@+id/tvTituloItem"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Título de la Actividad"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/mi_texto_primario"
+                android:ellipsize="end"
+                android:maxLines="1"/>
+
+            <!-- Tipo/Categoría (Gris oscuro/Azul) -->
+            <TextView
+                android:id="@+id/tvDescripcionItem"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Personal"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/brand_secondary"
+                android:layout_marginTop="4dp"/>
+
+            <!-- Fecha (Gris suave) -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="4dp"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:src="@android:drawable/ic_menu_my_calendar"
+                    app:tint="#757575"
+                    android:layout_marginEnd="4dp"/>
+
+                <TextView
+                    android:id="@+id/tvFechaItem"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="12/12/2025"
+                    android:textSize="12sp"
+                    android:textColor="#757575"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Checkbox Grande y Moderno -->
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/checkTerminar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/brand_primary"
+            android:scaleX="1.2"
+            android:scaleY="1.2"/>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
